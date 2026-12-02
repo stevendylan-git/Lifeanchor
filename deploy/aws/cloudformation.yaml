@@ -446,7 +446,6 @@ Resources:
                 ValueFrom: !Sub "${GeminiSecretArn}:GEMINI_API_KEY::"
               - !Ref AWS::NoValue
             - !If
-<<<<<<< HEAD
               - HasSellerBotSecret
               - Name: SELLER_EMAIL
                 ValueFrom: !Sub "${SellerBotSecretArn}:SELLER_EMAIL::"
